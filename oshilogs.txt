@@ -12,32 +12,32 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Navira =====
-[1]Navira      |15:44:40 | 16-12-2026| login OK @gnavira | score=4580 rank=1071
-[1]Navira      |15:44:40 | 16-12-2026| serverTime=2026-12-16T15:44:40.000Z local=2026-12-16T15:44:40.503Z
+[1]Navira      |11:24:03 | 17-12-2026| login OK @gnavira | score=4590 rank=1068
+[1]Navira      |11:24:03 | 17-12-2026| serverTime=2026-12-17T11:24:03.000Z local=2026-12-17T11:24:03.563Z
 --> [1]Navira menjalankan: Claim Daily
-[1]Navira      |15:44:44 | 16-12-2026| daily: OK +10 poin score=4590
+[1]Navira      |11:24:05 | 17-12-2026| daily: sudah klaim (already=true) score=4590
 --> [1]Navira menjalankan: Auto All Tasks (0 pending)
-[1]Navira      |15:44:44 | 16-12-2026| mode auto: verify 0 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Navira      |11:24:05 | 17-12-2026| mode auto: verify 0 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
 --> [1]Navira menjalankan: Watch Anime
-[1]Navira      |15:44:45 | 16-12-2026| watch: semua video sudah completed
+[1]Navira      |11:24:06 | 17-12-2026| watch: semua video sudah completed
 --> [1]Navira menjalankan: Read Article
-[1]Navira      |15:44:45 | 16-12-2026| news: 38/38 artikel selesai dibaca
-[1]Navira      |15:44:47 | 16-12-2026| mint eligibility: {"userId":"1686881794124382209","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
-[1]Navira      |15:44:47 | 16-12-2026| news: semua artikel sudah dibaca
+[1]Navira      |11:24:06 | 17-12-2026| news: 38/38 artikel selesai dibaca
+[1]Navira      |11:24:08 | 17-12-2026| mint eligibility: {"userId":"1686881794124382209","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Navira      |11:24:08 | 17-12-2026| news: semua artikel sudah dibaca
 --> [1]Navira menjalankan: Quiz Anime
 --> [1]Navira menjalankan: Music Missions (realtime, bisa lama!)
-[1]Navira      |15:44:49 | 16-12-2026| music: kedua misi sudah tercapai, stop
-[1]Navira      |15:44:49 | 16-12-2026| mission music-listens-10: sudah diklaim
-[1]Navira      |15:44:49 | 16-12-2026| mission music-minutes-30: sudah diklaim
-[1]Navira      |15:44:49 | 16-12-2026| mission anime-completed-3: sudah diklaim
+[1]Navira      |11:24:10 | 17-12-2026| music: kedua misi sudah tercapai, stop
+[1]Navira      |11:24:10 | 17-12-2026| mission music-listens-10: sudah diklaim
+[1]Navira      |11:24:10 | 17-12-2026| mission music-minutes-30: sudah diklaim
+[1]Navira      |11:24:10 | 17-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Navira menjalankan: Claim Missions
-[1]Navira      |15:44:49 | 16-12-2026| mission music-listens-10: sudah diklaim
-[1]Navira      |15:44:49 | 16-12-2026| mission music-minutes-30: sudah diklaim
-[1]Navira      |15:44:49 | 16-12-2026| mission anime-completed-3: sudah diklaim
+[1]Navira      |11:24:11 | 17-12-2026| mission music-listens-10: sudah diklaim
+[1]Navira      |11:24:11 | 17-12-2026| mission music-minutes-30: sudah diklaim
+[1]Navira      |11:24:11 | 17-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Navira menjalankan: Check Eligibility
 
 --- eligibility [1]Navira ---
-  @gnavira | score=4580 rank=1071
+  @gnavira | score=4590 rank=1068
   tasks    [####################] 2/2
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
@@ -49,17 +49,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Navira menjalankan: Read Manga
-[1]Navira      |15:44:54 | 16-12-2026| manga: 0/13 chapter belum completed
+[1]Navira      |11:24:14 | 17-12-2026| manga: 0/13 chapter belum completed
 --> [1]Navira menjalankan: Get Gift
-[1]Navira      |15:44:57 | 16-12-2026| gift: 3/12 belum diterima
-[1]Navira      |15:44:58 | 16-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Navira      |15:45:00 | 16-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Navira      |15:45:03 | 16-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Navira      |11:24:17 | 17-12-2026| gift: 3/12 belum diterima
+[1]Navira      |11:24:18 | 17-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Navira      |11:24:20 | 17-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Navira      |11:24:23 | 17-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Navira menjalankan: Setup Profile
-[1]Navira      |15:45:07 | 16-12-2026| profile: bio="https://x.com/gnavira" fav=kagura rewardAt=1791684761
-[1]Navira      |15:45:07 | 16-12-2026| profile: bonus sudah diklaim, skip
+[1]Navira      |11:24:26 | 17-12-2026| profile: bio="https://x.com/gnavira" fav=kagura rewardAt=1791684761
+[1]Navira      |11:24:26 | 17-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Navira menjalankan: Bind Wallet
-[1]Navira      |15:45:08 | 16-12-2026| wallet: sudah terikat 7exCTQFSfe... (solana)
+[1]Navira      |11:24:26 | 17-12-2026| wallet: sudah terikat 7exCTQFSfe... (solana)
 
 == RINGKASAN ==
-- Navira: daily=claimed | tasks OK 0/0 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Navira: daily=already | tasks OK 0/0 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
